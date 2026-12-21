@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login page</title>
+  <link href="https://unpkg.com/tailwindcss@^1.0/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="shortcut icon" href="fav.ico" type="image/x-icon">
+</head>
+<style>
+  body {
+    background-color: #adbbda79;
+  }
+</style>
+
+<body>
+  <header class="text-gray-600 body-font">
+    <div class="container mx-auto flex flex-wrap p-5 flex-col md:flex-row items-center">
+      <!-- Logo Image -->
+      <a class="flex title-font font-medium items-center text-gray-900 mb-4 md:mb-0">
+        <img src="img.jpg.ico" alt="The Guider Bro Logo" class="w-12 h-12 rounded-full">
+        <span class="ml-3 text-xl">The Guider Bro</span>
+      </a>
+      <nav
+        class="md:mr-auto md:ml-4 md:py-1 md:pl-4 md:border-l md:border-gray-400 flex flex-wrap items-center text-base justify-center">
+        <!-- <a class="mr-5 hover:text-gray-900" href="index.html">Home</a>
+          <a class="mr-5 hover:text-gray-900" href="About.html" target="_blank">About</a>
+          <a class="mr-5 hover:text-gray-900" href="contact.html" target="_blank">Contact</a> -->
+      </nav>
+    </div>
+  </header>
+  <section class="text-gray-600 body-font">
+    <div class="container px-5 py-24 mx-auto flex flex-wrap items-center">
+      <div class="lg:w-3/5 md:w-1/2 md:pr-16 lg:pr-0 pr-0">
+        <h1 class="title-font font-medium text-3xl text-gray-900">The Guider Bro</h1>
+        <p class="leading-relaxed mt-4">"The Guider Bro" aims to simplify everyday tasks through innovative AI
+          solutions. It empowers users with an AI-powered study assistant for personalized learning, a finance tracker
+          for managing budgets, a resume builder for career growth, and tools for health tracking and fitness. The
+          platform’s voice assistant and book provider further enhance convenience, making it a comprehensive hub for
+          productivity, personal development, and well-being. It’s a step towards smarter, efficient living.
+        </p>
+      </div>
+      <div class="lg:w-2/6 md:w-1/2 bg-gray-100 rounded-lg p-8 flex flex-col md:ml-auto w-full mt-10 md:mt-0">
+        <h2 class="text-gray-900 text-lg font-medium title-font mb-5">Sign Up</h2>
+        <div class="relative mb-4">
+          <label for="full-name" class="leading-7 text-sm text-gray-600">Full Name</label>
+          <input type="text" id="full-name"
+            class="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
+        </div>
+        <div class="relative mb-4">
+          <label for="email" class="leading-7 text-sm text-gray-600">Email</label>
+          <input type="email" id="email"
+            class="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
+        </div>
+        <div class="relative mb-4">
+          <label for="password" class="leading-7 text-sm text-gray-600">Password</label>
+          <input type="password" id="password"
+            class="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
+        </div>
+        <button id="signup-btn"
+          class="text-white bg-indigo-500 border-0 py-2 px-8 focus:outline-none hover:bg-indigo-600 rounded text-lg">Sign
+          Up</button>
+        <p class="text-xs text-gray-500 mt-3">Already have an account? <a href="#" id="switch-to-login"
+            class="text-indigo-500">Log In</a></p>
+      </div>
+    </div>
+  </section>
+  <section class="hidden text-gray-600 body-font" id="login-section">
+    <div class="container px-5 py-24 mx-auto flex flex-wrap items-center">
+      <div class="lg:w-3/5 md:w-1/2 md:pr-16 lg:pr-0 pr-0">
+        <h1 class="title-font font-medium text-3xl text-gray-900">Welcome Back!</h1>
+        <p class="leading-relaxed mt-4">Log in to access your account and continue using our services...</p>
+      </div>
+      <div class="lg:w-2/6 md:w-1/2 bg-gray-100 rounded-lg p-8 flex flex-col md:ml-auto w-full mt-10 md:mt-0">
+        <h2 class="text-gray-900 text-lg font-medium title-font mb-5">Log In</h2>
+        <div class="relative mb-4">
+          <label for="login-email" class="leading-7 text-sm text-gray-600">Email</label>
+          <input type="email" id="login-email"
+            class="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
+        </div>
+        <div class="relative mb-4">
+          <label for="login-password" class="leading-7 text-sm text-gray-600">Password</label>
+          <input type="password" id="login-password"
+            class="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
+        </div>
+        <a href="Main page.html"><button id="login-btn"
+            class="text-white bg-indigo-500 border-0 py-2 px-8 focus:outline-none hover:bg-indigo-600 rounded text-lg">Log
+            In</button></a>
+        <p class="text-xs text-gray-500 mt-3">Don't have an account? <a href="#" id="switch-to-signup"
+            class="text-indigo-500">Sign Up</a></p>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <section class="text-gray-600 body-font">
+    <div class="container px-5 py-24 mx-auto">
+      <div class="flex flex-col text-center w-full mb-20">
+        <h2 class="text-xs text-indigo-500 tracking-widest font-medium title-font mb-1">Feature Of Website </h2>
+        <h1 class="sm:text-3xl text-2xl font-medium title-font mb-4 text-gray-900">The Guider
+          Bro </h1>
+        <p class="lg:w-2/3 mx-auto leading-relaxed text-base">"The Guider Bro" offers AI-powered tools for personalized
+          study assistance, efficient personal finance tracking, and smart resume building. It includes features for
+          health and fitness tracking, voice assistance for hands-free productivity, and an online book provider. This
+          multi-functional platform is designed to enhance productivity, well-being, and personal growth in one place.
+        </p>
+      </div>
+      <div class="flex flex-wrap">
+        <div class="xl:w-1/4 lg:w-1/2 md:w-full px-8 py-6 border-l-2 border-gray-200 border-opacity-60">
+          <h2 class="text-lg sm:text-xl text-gray-900 font-medium title-font mb-2">AI-Powered Study Assistant</h2>
+          <p class="leading-relaxed text-base mb-4">An intelligent study tool offering personalized learning plans,
+            instant answers, and efficient academic support.</p>
+          <a class="text-indigo-500 inline-flex items-center"
+            href="https://en.wikipedia.org/wiki/Artificial_intelligence">Learn More
+            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              class="w-4 h-4 ml-2" viewBox="0 0 24 24">
+              <path d="M5 12h14M12 5l7 7-7 7"></path>
+            </svg>
+          </a>
+        </div>
+        <div class="xl:w-1/4 lg:w-1/2 md:w-full px-8 py-6 border-l-2 border-gray-200 border-opacity-60">
+          <h2 class="text-lg sm:text-xl text-gray-900 font-medium title-font mb-2">Personal Finance Tracer for Student
+          </h2>
+          <p class="leading-relaxed text-base mb-4">A smart tool to help students track expenses, set budgets, and
+            manage finances effectively.</p>
+          <a class="text-indigo-500 inline-flex items-center"
+            href="https://en.wikipedia.org/wiki/Personal_finance">Learn More
+            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              class="w-4 h-4 ml-2" viewBox="0 0 24 24">
+              <path d="M5 12h14M12 5l7 7-7 7"></path>
+            </svg>
+          </a>
+        </div>
+        <div class="xl:w-1/4 lg:w-1/2 md:w-full px-8 py-6 border-l-2 border-gray-200 border-opacity-60">
+          <h2 class="text-lg sm:text-xl text-gray-900 font-medium title-font mb-2">AI-Powered Resume Builder</h2>
+          <p class="leading-relaxed text-base mb-4"> An intelligent tool that creates professional, tailored resumes,
+            enhancing career opportunities with ease.</p>
+          <a class="text-indigo-500 inline-flex items-center"
+            href="https://en.wikipedia.org/wiki/R%C3%A9sum%C3%A9">Learn More
+            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              class="w-4 h-4 ml-2" viewBox="0 0 24 24">
+              <path d="M5 12h14M12 5l7 7-7 7"></path>
+            </svg>
+          </a>
+        </div>
+        <div class="xl:w-1/4 lg:w-1/2 md:w-full px-8 py-6 border-l-2 border-gray-200 border-opacity-60">
+          <h2 class="text-lg sm:text-xl text-gray-900 font-medium title-font mb-2">Health and Fitness Tracker</h2>
+          <p class="leading-relaxed text-base mb-4">
+            A comprehensive tool to monitor health, set fitness goals, and track progress for a healthier lifestyle.</p>
+          <a class="text-indigo-500 inline-flex items-center" href="https://en.wikipedia.org/wiki/Fitness_tracker">Learn
+            More
+            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              class="w-4 h-4 ml-2" viewBox="0 0 24 24">
+              <path d="M5 12h14M12 5l7 7-7 7"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="text-gray-600 body-font">
+    <div class="container px-5 py-8 mx-auto flex items-center sm:flex-row flex-col">
+      <a class="flex title-font font-medium items-center md:justify-start justify-center text-gray-900">
+        <img src="img.jpg.ico" alt="Logo" class="w-10 h-10 rounded-full">
+        <span class="ml-3 text-xl">The Guider Bro</span>
+      </a>
+      <p class="text-sm text-gray-500 sm:ml-4 sm:pl-4 sm:border-l-2 sm:border-gray-200 sm:py-2 sm:mt-0 mt-4">© 2024 The
+        Guider Bro —
+        <a href="https://twitter.com/knyttneve" class="text-gray-600 ml-1" rel="noopener noreferrer"
+          target="_blank">@The_Guider_Bro</a>
+      </p>
+      <span class="inline-flex sm:ml-auto sm:mt-0 mt-4 justify-center sm:justify-start">
+        <a class="text-gray-500">
+          <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5"
+            viewBox="0 0 24 24">
+            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
+          </svg>
+        </a>
+        <a class="ml-3 text-gray-500">
+          <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5"
+            viewBox="0 0 24 24">
+            <path
+              d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z">
+            </path>
+          </svg>
+        </a>
+        <a class="ml-3 text-gray-500">
+          <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            class="w-5 h-5" viewBox="0 0 24 24">
+            <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01"></path>
+          </svg>
+        </a>
+        <a class="ml-3 text-gray-500">
+          <svg fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="0"
+            class="w-5 h-5" viewBox="0 0 24 24">
+            <path stroke="none"
+              d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"></path>
+            <circle cx="4" cy="4" r="2" stroke="none"></circle>
+          </svg>
+        </a>
+      </span>
+    </div>
+  </footer>
+
+</body>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const signupSection = document.querySelector("section");
+    const loginSection = document.getElementById("login-section");
+    const switchToLoginLink = document.getElementById("switch-to-login");
+    const switchToSignupLink = document.getElementById("switch-to-signup");
+    const signupBtn = document.getElementById("signup-btn");
+    const loginBtn = document.getElementById("login-btn");
+
+    // Switch to Login
+    switchToLoginLink.addEventListener("click", (e) => {
+      e.preventDefault();
+      signupSection.classList.add("hidden");
+      loginSection.classList.remove("hidden");
+    });
+
+    // Switch to Signup
+    switchToSignupLink.addEventListener("click", (e) => {
+      e.preventDefault();
+      loginSection.classList.add("hidden");
+      signupSection.classList.remove("hidden");
+    });
+
+    // Handle Signup
+    signupBtn.addEventListener("click", () => {
+      const fullName = document.getElementById("full-name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const password = document.getElementById("password").value.trim();
+
+      if (fullName && email && password) {
+        const users = JSON.parse(localStorage.getItem("users")) || [];
+        const existingUser = users.find(user => user.email === email);
+        if (existingUser) {
+          alert("Email is already registered.");
+          return;
+        }
+        users.push({ fullName, email, password });
+        localStorage.setItem("users", JSON.stringify(users));
+        alert("Sign up successful! Please log in.");
+        switchToLoginLink.click();
+      } else {
+        alert("Please fill in all fields.");
+      }
+    });
+
+    // Handle Login
+    loginBtn.addEventListener("click", () => {
+      const email = document.getElementById("login-email").value.trim();
+      const password = document.getElementById("login-password").value.trim();
+      const users = JSON.parse(localStorage.getItem("users")) || [];
+      const user = users.find(user => user.email === email && user.password === password);
+      if (user) {
+        alert(`Welcome back, ${user.fullName}!`);
+      } else {
+        alert("Invalid email or password.");
+      }
+    });
+  });
+</script>
+
+</html>
